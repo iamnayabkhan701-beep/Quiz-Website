@@ -1,0 +1,249 @@
+/* body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #dbeff2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.quiz-container{
+    background: #fff;
+    width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.quiz-container h2{
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #222;
+}
+.option{
+    margin: 15px 0;
+    font-size: 16px;
+}
+.option input{
+    margin-right: 10px;
+}
+button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #6aa9d8;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover{
+    background: #4f92c5;
+} */
+ /* body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #d8edf2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.quiz-container {
+    width: 500px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-container h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.option {
+    display: block;
+    margin: 18px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.option input {
+    margin-right: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #6fa8dc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5b95cc;
+} */
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #8fb3e8, #b59de6);
+}
+
+/* Quiz container */
+.quiz_section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#quiz {
+    background: #fff;
+    width: 500px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Question title */
+#question {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* Options list */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 12px 0;
+    position: relative;
+}
+
+/* Hide default radio */
+.Answer {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Styled option */
+label {
+    display: block;
+    padding: 12px 15px 12px 40px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+    color: #555;
+}
+
+/* Custom radio circle */
+label::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* Checked state */
+.Answer:checked + label {
+    border-color: #6c8df5;
+    background: #f0f4ff;
+    color: #333;
+}
+
+.Answer:checked + label::before {
+    background: #6c8df5;
+    border-color: #6c8df5;
+}
+
+/* Button */
+#submit {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background: #6c8df5;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit:hover {
+    background: #5a78d6;
+}
+/* result box */
+.result {
+    background: #f5f5f5;
+    padding: 30px 40px;
+    border-radius: 10px;
+    text-align: center;
+    width: 450px;
+    margin: auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* heading */
+.result h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* sub text */
+.result p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* button */
+.reload-btn {
+    background: #5b7cfa;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.reload-btn:hover {
+    background: #3f5de0;
+}
